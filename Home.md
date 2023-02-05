@@ -15,4 +15,4 @@ The goal is to build and run adempiere with eclipse.
 - because eclipse will build atomatically and the build will fail
 
 ## First [[prepare your workspace|Prepare-eclipse-workspace]]
-## Then clone
+## Then Checkout
