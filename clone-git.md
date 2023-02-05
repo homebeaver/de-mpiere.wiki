@@ -10,8 +10,15 @@ You can
 
 It takes a while.
 Meanwhile you can think about the differce between "nested (eclipse) projects", "Subdirs in git" and "git Submodules".
+
+![grafik](https://user-images.githubusercontent.com/3493126/216849265-aef47f00-d220-4589-9043-bccbf0d7138e.png)
+
 - Import existing Eclipse projects
 - but unselect the root project "adempiere"
+
+![grafik](https://user-images.githubusercontent.com/3493126/216849418-2ea52ce8-d3e4-43f3-95ad-812fd9c196e5.png)
+
+There are two ways eclipse shows you a big project with nested subprojects. As one big project. Or as 42 (nested) projects. I prefere the second.
 
 # Build Path Problems
 
