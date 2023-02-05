@@ -12,4 +12,4 @@ The goal is to build and run adempiere with eclipse.
 
 **Do not:**
 - [clone adempiere from git to an eclipse workspace](https://klst.gitbook.io/adempiere/dev/eclipse#adempiere-in-eclipse)
-- because will build atomatically and the build will fail
+- because eclipse will build atomatically and the build will fail
