@@ -33,7 +33,7 @@ When cloning and checkout is finished you will see a missing extension window (i
 In ADempiere there are 3 different build methods
 - ant
 - gradle - introduced with V3.9.4
-- eclipse ... - defined but not used and not maintained by the developers. This is why we get the Problems.
+- the default eclipse jdt javabuilder - defined but not used and not maintained by the AD-developers. This is why we get the Problems.
 
 ## What to do
 
@@ -53,5 +53,7 @@ base->{org.adempiere.project, org.adempiere.request}
 
 This was discussed in [issue 2231](https://github.com/adempiere/adempiere/issues/2231) and [pull 2400](https://github.com/adempiere/adempiere/pull/2400).
 
-### missing libraries
+### missing libraries and other Problems
+
+You can solve each problem step by step or you can clone the branch `3.9.4.-de-1` from `git@github.com:homebeaver/de-mpiere.git`
 
