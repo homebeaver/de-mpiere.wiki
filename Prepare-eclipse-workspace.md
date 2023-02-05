@@ -1,4 +1,4 @@
-Before cloning from git create an new warkspace
+Before cloning from git create an new workspace
 - with name "AD394" or you choice
 - set encoding to UTF-8
 - set default JRE to JDK-17 (Minimum JDK-11)
