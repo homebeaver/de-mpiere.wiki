@@ -15,7 +15,9 @@ Meanwhile you can think about the differce between "nested (eclipse) projects", 
 
 # Build Path Problems
 
-When cloning and checkout is finished you will see XXX and some Problems:
+When cloning and checkout is finished you will see a missing extension window (ignore it for now) and some Problems you should not ignore:
+
+![grafik](images/AD394-IDE-eclispse.PNG)
 
 ![grafik](https://user-images.githubusercontent.com/3493126/216816632-42dd278f-e350-4134-83a0-88380dd9d55c.png)
 
