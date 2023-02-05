@@ -1,2 +1,2 @@
 ## [[Prepare eclipse|Prepare-eclipse-workspace]]
-## [[clone git]]  clone-git
+## [[clone git (Checkout)|clone-git]]
