@@ -27,3 +27,17 @@ In ADempiere there are 3 different build methods
 - eclipse ... - defined but not used by the developers. This is why we get the Problems.
 
 ## What to do
+
+### Resolve the cycles
+
+```
+Description	Resource	Path	Location	Type
+One or more cycles were detected in the build path of project 'base'. The paths towards the cycle and cycle are:
+->{base, org.adempiere.project}
+->{base, org.adempiere.project, org.adempiere.request}
+base->{org.adempiere.project, org.adempiere.request}
+->{base, org.adempiere.request}	base		Build path	Build Path Problem
+```
+
+### missing libraries
+
