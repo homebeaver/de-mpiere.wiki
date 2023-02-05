@@ -6,6 +6,10 @@ I start from scatch with
 - Windows 10
 - Eclipse IDE for Java Developers (includes Incubating components) Version: 2021-09 (4.21.0)
 - java openjdk version "17.0.4" 2022-07-19, OpenJDK Runtime Environment Temurin-17.0.4+8 (build 17.0.4+8)
-- PostgreSQL 15.1
+- [PostgreSQL 15.1](https://www.postgresql.org/files/documentation/pdf/15/postgresql-15-A4.pdf)
 
-The goal is to build and run adempiere with eclispe.
+The goal is to build and run adempiere with eclipse.
+
+**Do not:**
+- [clone adempiere from git to an eclipse workspace](https://klst.gitbook.io/adempiere/dev/eclipse#adempiere-in-eclipse)
+- because will build atomatically and the build will fail
