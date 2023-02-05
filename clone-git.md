@@ -30,6 +30,8 @@ In ADempiere there are 3 different build methods
 
 ### Resolve the cycles
 
+What are project cycles?
+
 ```
 Description	Resource	Path	Location	Type
 One or more cycles were detected in the build path of project 'base'. The paths towards the cycle and cycle are:
@@ -38,6 +40,8 @@ One or more cycles were detected in the build path of project 'base'. The paths 
 base->{org.adempiere.project, org.adempiere.request}
 ->{base, org.adempiere.request}	base		Build path	Build Path Problem
 ```
+
+This was discussed in [issue 2231](https://github.com/adempiere/adempiere/issues/2231) and [pull 2400](https://github.com/adempiere/adempiere/pull/2400).
 
 ### missing libraries
 
