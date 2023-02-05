@@ -1,2 +1,2 @@
-## [[projects in SwingSet3|prepare]]
+## [[Prepare eclipse|Prepare-eclipse-workspace]]
 ## [[clone git]]  clone-git
