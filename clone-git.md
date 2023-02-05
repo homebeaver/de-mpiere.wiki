@@ -24,7 +24,7 @@ When cloning and checkout is finished you will see XXX and some Problems:
 In ADempiere there are 3 different build methods
 - ant
 - gradle - introduced with V3.9.4
-- eclipse ... - defined but not used by the developers. This is why we get the Problems.
+- eclipse ... - defined but not used and not maintained by the developers. This is why we get the Problems.
 
 ## What to do
 
@@ -32,6 +32,7 @@ In ADempiere there are 3 different build methods
 
 What are project cycles?
 
+example:
 ```
 Description	Resource	Path	Location	Type
 One or more cycles were detected in the build path of project 'base'. The paths towards the cycle and cycle are:
