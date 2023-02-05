@@ -12,3 +12,12 @@ It takes a while.
 Meanwhile you can think about the differce between "nested (eclipse) projects", "Subdirs in git" and "git Submodules".
 - Import existing Eclipse projects
 - but unselect the root project "adempiere"
+
+# Build Path Problems
+
+When cloning and checkout is finished you will see XXX and some Problems:
+
+![grafik](https://user-images.githubusercontent.com/3493126/216816632-42dd278f-e350-4134-83a0-88380dd9d55c.png)
+
+## Why
+## What to do
