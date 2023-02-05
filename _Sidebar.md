@@ -1,3 +1,5 @@
 ## [[Home]]
 ## [[Prepare eclipse|Prepare-eclipse-workspace]]
-## [[clone git (Checkout)|clone-git]]
+## [[Clone git (Checkout)|clone-git]]
+## [[Build with ant|build-with-ant]]
+
