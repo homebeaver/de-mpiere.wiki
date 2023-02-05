@@ -11,5 +11,6 @@ I start from scatch with
 The goal is to build and run adempiere with eclipse.
 
 **Do not:**
-- [clone adempiere from git to an eclipse workspace](https://klst.gitbook.io/adempiere/dev/eclipse#adempiere-in-eclipse)
+- [Checkout adempiere from Git](https://klst.gitbook.io/adempiere/dev/eclipse#adempiere-in-eclipse)
 - because eclipse will build atomatically and the build will fail
+- first prepare your workspace
