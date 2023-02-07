@@ -25,5 +25,5 @@ sql> CREATE ROLE %2 SUPERUSER LOGIN PASSWORD '%3'
 
 >createdb --host=localhost --port=5432 --encoding=UNICODE --owner=%2 --username=%2 ad394
 
->psql --host=localhost --port=5433 --username=%2--dbname=ad394 --file=ad394_seed.dmp
+>psql --host=localhost --port=5432 --username=%2--dbname=ad394 --file=ad394_seed.dmp
 ```
